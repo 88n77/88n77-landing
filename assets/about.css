@@ -1,0 +1,67 @@
+/* 88n77 — /about page (profile, featured, FAQ) */
+.about-page .service-hero h1{margin:0;font:400 clamp(44px,6vw,86px)/.98 Grotesk,Arial,sans-serif;letter-spacing:-.04em}
+.about-page .service-hero h1 span{color:var(--orange)}
+.service-card a{color:#f4bd95;border-bottom:1px solid #6a3e1f;transition:color .25s,border-color .25s}
+.service-card a:hover{color:var(--orange);border-color:var(--orange)}
+
+/* ID card */
+.id-card{justify-self:end;width:100%;max-width:420px;padding:26px 28px 30px;background:linear-gradient(160deg,#1a130d,#110e0b 60%);border:1px solid #57321a;border-radius:20px;text-align:center;position:relative;overflow:hidden}
+.id-card::after{content:"";position:absolute;inset:auto -40% -60% -40%;height:70%;background:radial-gradient(closest-side,#ff690022,transparent);pointer-events:none}
+.id-card-top{display:flex;justify-content:space-between;align-items:center;font:11px/1 var(--mono);letter-spacing:.08em;color:#b28059;margin-bottom:26px}
+.id-card-top i{width:9px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.id-card-avatar{width:128px;height:128px;border-radius:50%;border:2px solid #ff6900;padding:4px;background:#0b0b0b;object-fit:cover}
+.id-card-name{font:700 34px/1 Identity,Grotesk,sans-serif;margin-top:18px;letter-spacing:-.02em}
+.id-card-handle{display:inline-block;margin-top:8px;font:13px/1 var(--mono);color:#f4bd95}
+.id-card-handle:hover{color:var(--orange)}
+.id-card-role{margin:16px 0 18px;color:#aa9786;font-size:14px}
+.id-card-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.id-card-tags span{font:11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:#c7783c;border:1px solid #3b2a1d;background:#14110f;border-radius:8px;padding:8px 10px}
+
+/* Featured (Elon) */
+.featured{padding-top:70px;padding-bottom:10px}
+.featured-box{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center;padding:48px 52px;background:#17120d;border:1px solid #57321a;border-radius:20px}
+.featured-copy h2{margin:0 0 20px;font:400 clamp(32px,4vw,52px)/1.02 Grotesk,Arial,sans-serif;letter-spacing:-.03em}
+.featured-copy h2 span{color:var(--orange)}
+.featured-copy p{color:#b7a594;font-size:16px;line-height:1.75;margin:0 0 28px;max-width:560px}
+.featured-actions{display:flex;flex-wrap:wrap;gap:12px}
+.featured-ghost{color:#f1e4d8;border-color:#57321a;background:#1f160f}
+.featured-ghost:hover{border-color:var(--orange)}
+.featured-embed{min-width:0;display:flex;justify-content:center}
+.featured-embed .twitter-tweet{margin:0!important}
+.featured-embed blockquote.twitter-tweet{width:100%;max-width:520px;padding:24px;border:1px solid #3b2a1d;border-radius:14px;background:#0f0d0b;color:#d9cfc6;font-size:15px}
+.featured-embed blockquote.twitter-tweet p{font-size:22px;margin:0 0 12px;color:#fff}
+.featured-embed blockquote.twitter-tweet a{color:#f4bd95}
+
+/* Socials: 6 items in 3 columns */
+.about-page .social-section{padding-top:70px}
+.about-social{grid-template-columns:repeat(3,minmax(0,1fr))}
+.about-social>a:nth-child(3n+1){border-left:0}
+.about-social>a:nth-child(n+4){border-top:1px solid #2c241d}
+
+/* FAQ */
+.faq{padding-top:70px;padding-bottom:70px}
+.faq-list{display:grid;gap:12px}
+.faq-item{background:#14110f;border:1px solid #3b2a1d;border-radius:13px;transition:border-color .25s}
+.faq-item[open]{border-color:#6a3e1f}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 26px;cursor:pointer;list-style:none;font-size:19px;letter-spacing:-.3px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary svg{color:var(--orange);transition:transform .3s var(--ease)}
+.faq-item[open] summary svg{transform:rotate(45deg)}
+.faq-item p{margin:0;padding:0 26px 24px;color:#a18d7a;font-size:15px;line-height:1.75;max-width:900px}
+
+@media(max-width:900px){
+  .id-card{justify-self:stretch;max-width:none}
+  .featured-box{grid-template-columns:1fr;padding:36px 30px;gap:34px}
+  .about-social{grid-template-columns:1fr 1fr}
+  .about-social>a:nth-child(3n+1){border-left:1px solid #2c241d}
+  .about-social>a:nth-child(odd){border-left:0}
+  .about-social>a:nth-child(n+3){border-top:1px solid #2c241d}
+}
+@media(max-width:620px){
+  .featured,.about-page .social-section,.faq{padding-top:48px}
+  .featured-box{padding:28px 20px}
+  .featured-copy p{font-size:14px}
+  .faq-item summary{font-size:16px;padding:18px 18px}
+  .faq-item p{padding:0 18px 20px;font-size:14px}
+  .id-card-avatar{width:104px;height:104px}
+}

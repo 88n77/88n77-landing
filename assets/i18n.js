@@ -85,6 +85,10 @@
     'Rayon avatar': 'Аватар Rayon',
     // document titles
     '88n77 — projects & development': '88n77 — проєкти та розробка',
+    '88n77 — developer & crypto/AI creator': '88n77 — розробник і крипто/AI-автор',
+    'Featured': 'Згадки',
+    'Elon Musk quote-posted my X article on Grok 4.5 + Blender MCP': 'Ілон Маск процитував мою статтю в X про Grok 4.5 + Blender MCP',
+    'More about 88n77': 'Більше про 88n77',
     'Custom development — 88n77': 'Розробка на замовлення — 88n77',
   };
 

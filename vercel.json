@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/soft.html", "destination": "/about.html", "permanent": true },
+    { "source": "/about", "destination": "/about.html", "permanent": true },
+    { "source": "/uk", "destination": "/uk/about.html", "permanent": true },
+    { "source": "/uk/about", "destination": "/uk/about.html", "permanent": true },
+    { "source": "/ua", "destination": "/uk/about.html", "permanent": true }
+  ]
+}
