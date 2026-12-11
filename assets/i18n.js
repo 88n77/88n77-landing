@@ -90,23 +90,14 @@
     'Elon Musk quote-posted my X article on Grok 4.5 + Blender MCP': 'Ілон Маск процитував мою статтю в X про Grok 4.5 + Blender MCP',
     'More about 88n77': 'Більше про 88n77',
     'Custom development — 88n77': 'Розробка на замовлення — 88n77',
-    // cases (home block + /cases page; case texts themselves use data-l="en|uk")
+    // cases (home block + /cases page; item texts use data-l="en|uk")
     'Cases': 'Кейси',
+    'See cases': 'Дивитись кейси',
     'Selected': 'Вибрані',
     'cases': 'кейси',
-    'What I built for clients': 'Що я зробив для клієнтів',
-    'and for myself.': 'і для себе.',
-    'All cases': 'Усі кейси',
-    'Client work': 'На замовлення',
-    'Own project': 'Власний проєкт',
-    'Own projects': 'Власні проєкти',
-    'All': 'Усі',
-    'Details': 'Детальніше',
-    'Things I’ve': 'Що я',
-    'built': 'зробив',
-    'Client work and my own projects: platforms, bots, Mini Apps, monitors and dashboards. Each case shows the task, the solution and the result.': 'Роботи на замовлення і власні проєкти: платформи, боти, Mini Apps, монітори й панелі. У кожному кейсі є задача, рішення і результат.',
-    'See what I’ve built': 'Подивитись, що я зробив',
-    'Filter cases': 'Фільтр кейсів',
+    'Platforms, apps and bots.': 'Платформи, застосунки й боти.',
+    'See them working.': 'Дивись, як вони працюють.',
+    'Close': 'Закрити',
     'Cases — 88n77': 'Кейси — 88n77',
   };
 
