@@ -58,3 +58,4 @@ html:not([lang="uk"]) [data-l="uk"],html[lang="uk"] [data-l="en"]{display:none}
   .sc-card h3{font-size:20px}
   .sc-big.sc-media-shots img{max-width:48%}
 }
+.sc-live{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:2px;font-size:13px;color:#ff9c55;border-bottom:1px solid #7b4827;padding:3px 0;transition:color .2s,border-color .2s}.sc-live:hover{color:#ff6900;border-color:#ff6900}.sc-live:focus-visible{outline:2px solid #ff6900;outline-offset:4px}
