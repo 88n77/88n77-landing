@@ -174,6 +174,9 @@
 
   let stored = 'en';
   try { stored = localStorage.getItem(KEY) || 'en'; } catch (_) {}
+  // ?lang=uk|en in the link (ads, shared links) wins over the saved choice and becomes the saved choice
+  const asked = new URLSearchParams(location.search).get('lang');
+  if (asked === 'uk' || asked === 'en') stored = asked;
   apply(stored === 'uk' ? 'uk' : 'en');
 
   toggle?.addEventListener('click', () => {
